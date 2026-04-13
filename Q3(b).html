@@ -1,0 +1,20 @@
+<!-- Q3 (b) prompt() to Collect Input, Store in Array, Display -->
+<!DOCTYPE html>
+<html>
+<body>
+  <script>
+    let items = [];
+    let count = 3; // collect 3 inputs
+
+    for (let i = 0; i < count; i++) {
+      let input = prompt("Enter item " + (i + 1) + ":");
+      items.push(input);
+    }
+
+    document.write("<h3>Array Elements:</h3>");
+    for (let i = 0; i < items.length; i++) {
+      document.write("Item " + (i + 1) + ": " + items[i] + "<br>");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- Q7 (b) Email Validation — Check for '@' Symbol -->
+ <!DOCTYPE html>
+<html>
+<body>
+  <h2>Email Validation</h2>
+  <form onsubmit="validateEmail(event)">
+    <input type="text" id="email" placeholder="Enter your email">
+    <button type="submit">Submit</button>
+  </form>
+  <p id="message" style="color:red;"></p>
+
+  <script>
+    function validateEmail(e) {
+      e.preventDefault();
+      let email = document.getElementById("email").value;
+
+      if (email.indexOf("@") === -1) {
+        document.getElementById("message").innerText =
+          "Invalid email! '@' symbol is missing.";
+      } else {
+        document.getElementById("message").style.color = "green";
+        document.getElementById("message").innerText =
+          "Email is valid!";
+      }
+    }
+  </script>
+</body>
+</html>

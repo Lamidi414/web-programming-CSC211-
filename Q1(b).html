@@ -1,0 +1,45 @@
+<!-- Q1 (b) Design a Webpage with ID, Classes, Button, CSS, onmouseover -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Design Page</title>
+  <style>
+    /* III. Unique styles by class and ID */
+    #main-header {
+      color: blue;
+      font-size: 28px;
+    }
+    .intro {
+      color: green;
+      font-size: 16px;
+    }
+    .summary {
+      color: gray;
+      font-size: 14px;
+    }
+    .btn-special {
+      background-color: orange;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- I. Header with ID -->
+  <h1 id="main-header">Welcome to My Page</h1>
+
+  <!-- II. Paragraphs with different classes -->
+  <p class="intro">This is the introduction paragraph.</p>
+  <p class="summary">This is the summary paragraph.</p>
+
+  <!-- III. Button with specific class -->
+  <button class="btn-special"
+    onmouseover="this.style.backgroundColor='red'; this.innerText='Hovered!'"
+    onmouseout="this.style.backgroundColor='orange'; this.innerText='Hover Me'">
+    Hover Me
+  </button>
+
+</body>
+</html>

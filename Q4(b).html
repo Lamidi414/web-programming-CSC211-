@@ -1,0 +1,37 @@
+<!-- Q4 (b) Grade Calculator using switch -->
+ <!DOCTYPE html>
+<html>
+<body>
+  <h2>Grade Calculator</h2>
+  <input type="number" id="marks" placeholder="Enter marks (0-100)">
+  <button onclick="calcGrade()">Get Grade</button>
+  <p id="grade"></p>
+  <p id="range"></p>
+
+  <script>
+    function calcGrade() {
+      let marks = parseInt(document.getElementById("marks").value);
+      let grade;
+      let range = Math.floor(marks / 10);
+
+      switch(true) {
+        case (marks >= 70):
+          grade = "A - Distinction"; break;
+        case (marks >= 60):
+          grade = "B - Credit"; break;
+        case (marks >= 50):
+          grade = "C - Merit"; break;
+        case (marks >= 45):
+          grade = "D - Pass"; break;
+        case (marks >= 40):
+          grade = "E - Pass"; break;
+        default:
+          grade = "F - Fail";
+      }
+
+      document.getElementById("grade").innerText = "Grade: " + grade;
+      document.getElementById("range").innerText = "Average: " + range;
+    }
+  </script>
+</body>
+</html>

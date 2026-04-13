@@ -1,0 +1,29 @@
+<!-- Q1 (c) onmouseover — Change Background Color & Text of HTML Element -->
+ <!DOCTYPE html>
+<html>
+<head>
+  <style>
+    #myDiv {
+      width: 300px;
+      padding: 20px;
+      background-color: lightblue;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="myDiv"
+    onmouseover="
+      this.style.backgroundColor='yellow';
+      this.innerText='Mouse is over me!'
+    "
+    onmouseout="
+      this.style.backgroundColor='lightblue';
+      this.innerText='Hover over me!'
+    ">
+    Hover over me!
+  </div>
+
+</body>
+</html>
